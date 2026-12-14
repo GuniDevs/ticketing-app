@@ -39,7 +39,7 @@ HELPDESK_SECRET=change-me .venv/bin/python -m helpdesk      # serves on http://1
 Settings come from the environment: `HELPDESK_DB` (database file, default `helpdesk.db`) and `HELPDESK_SECRET` (token key; without it
 a new key is made at each start, so tokens stop working after a restart).
 
-## API
+## API testing 
 
 | Method and path | Who | What |
 | --- | --- | --- |
